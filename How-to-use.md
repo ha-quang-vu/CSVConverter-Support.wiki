@@ -12,5 +12,6 @@ a. Folder path: Default, CSV file will general to root Folder. You can config by
 b. Start row, Start Column, End row, End Column Default will start from row 0 and column 0 End to last row and last column.
 
 If you want to improve anything you can email to me at: info-appli-en@se-ec.co.jp
+
 If you want to report bugs or create new issue you can open new issue at here: https://github.com/ha-quang-vu/CSVConverter-Support/issues
 
