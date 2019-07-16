@@ -5,7 +5,9 @@ Use this tool to export your Excel file directory to your Drobox!
 Using very easy!
 
 Get your Dropbox Application Token Detail how to get token, please refer to Dropbox Document: https://blogs.dropbox.com/developers/2014/05/generate-an-access-token-for-your-own-account/
-Optional Setting: a. Folder path: Default, CSV file will general to root Folder. You can config by your self. Something like: /test01...
+
+Optional Setting: 
+a. Folder path: Default, CSV file will general to root Folder. You can config by your self. Something like: /test01...
 
 b. Start row, Start Column, End row, End Column Default will start from row 0 and column 0 End to last row and last column.
 
